@@ -11,6 +11,15 @@ class OC_Theme {
             'id' => 'outlaw-source-offer', 'rel' => 'alternate',
             'title' => 'Source code', 'href' => $this->sourceUrl,
         ]);
+        // Modern browsers keep the SVG palette adaptive; legacy icons remain available.
+        $cache = \OC::$server->get(\OCP\IConfig::class)->getAppValue('theming', 'cachebuster', '0');
+        $favicon = \OC::$WEBROOT . '/apps/theming/image/favicon?useSvg=1&v=' . rawurlencode($cache);
+        \OCP\Util::addHeader('link', [
+            'rel' => 'icon', 'type' => 'image/svg+xml', 'href' => $favicon,
+        ]);
+        \OCP\Util::addHeader('link', [
+            'rel' => 'mask-icon', 'href' => $favicon, 'color' => '#789154',
+        ]);
         \OCP\Util::addScript('core', 'outlaw-source');
         \OCP\Util::addStyle('core', 'outlaw-source');
     }

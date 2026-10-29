@@ -1,0 +1,6 @@
+/* Keep the Outlaw Cloud mark clear of the guest login panel. */
+#header.header-guest .logo {
+	margin-block-end: 1em;
+	/* The logo sits on the existing blue page background. */
+	color-scheme: dark;
+}
