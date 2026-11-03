@@ -20,8 +20,8 @@ class OC_Theme {
         \OCP\Util::addHeader('link', [
             'rel' => 'mask-icon', 'href' => $favicon, 'color' => '#789154',
         ]);
-        \OCP\Util::addScript('core', 'outlaw-source');
-        \OCP\Util::addStyle('core', 'outlaw-source');
+        \OCP\Util::addScript('core', 'outlaw-cloud');
+        \OCP\Util::addStyle('core', 'outlaw-cloud');
     }
 
     public function getLongFooter(): string {

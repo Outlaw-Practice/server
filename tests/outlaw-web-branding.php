@@ -59,8 +59,10 @@ namespace {
         ['link', ['rel' => 'icon', 'type' => 'image/svg+xml', 'href' => $favicon]],
         ['link', ['rel' => 'mask-icon', 'href' => $favicon, 'color' => '#789154']],
     ], 'The source offer and adaptive icon headers must preserve their exact targets');
-    check(\OCP\Util::$scripts === [['core', 'outlaw-source']], 'Source-offer script missing');
-    check(\OCP\Util::$styles === [['core', 'outlaw-source']], 'Source-offer stylesheet missing');
+    check(\OCP\Util::$scripts === [['core', 'outlaw-cloud']], 'Updated theme script missing');
+    check(\OCP\Util::$styles === [['core', 'outlaw-cloud']], 'Updated theme stylesheet missing');
+    check(is_file(OC::$SERVERROOT . '/core/js/outlaw-cloud.js'), 'Theme script must exist');
+    check(is_file(OC::$SERVERROOT . '/core/css/outlaw-cloud.css'), 'Theme stylesheet must exist');
     check(str_contains($theme->getLongFooter(), 'href="' . $source . '"'), 'Footer source target must follow the installed release');
     $css = file_get_contents(OC::$SERVERROOT . '/themes/outlaw/core/css/guest.css');
     check(str_contains($css, 'margin-block-end: 1em;'), 'Guest logo spacing must remain 1em');

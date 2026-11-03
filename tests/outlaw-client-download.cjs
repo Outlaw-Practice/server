@@ -5,7 +5,7 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const { JSDOM } = require(process.argv[2] || 'jsdom');
-const script = fs.readFileSync(process.argv[3] || path.join(__dirname, '../core/js/outlaw-source.js'), 'utf8');
+const script = fs.readFileSync(process.argv[3] || path.join(__dirname, '../core/js/outlaw-cloud.js'), 'utf8');
 const downloadPath = '/source/outlaw-cloud-mac-35.0.0.18/Outlaw-Cloud-35.0.0.18-arm64.dmg';
 const tick = () => new Promise(resolve => setImmediate(resolve));
 async function close(dom) {
