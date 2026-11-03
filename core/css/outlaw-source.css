@@ -4,3 +4,46 @@
     text-align: center;
     font-size: 14px;
 }
+
+#app-dashboard .outlaw-client-download {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    box-sizing: border-box;
+    width: min(760px, calc(100% - 32px));
+    margin: 16px auto 24px;
+    padding: 20px 24px;
+    border-radius: var(--border-radius-large);
+    background: var(--color-main-background);
+    color: var(--color-main-text);
+}
+
+#app-dashboard .outlaw-client-download h3 {
+    margin: 0 0 4px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+#app-dashboard .outlaw-client-download p {
+    margin: 0;
+    font-size: 14px;
+}
+
+#app-dashboard .outlaw-client-download__button {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 20px;
+    border-radius: var(--border-radius-pill);
+    background: var(--color-primary-element);
+    color: var(--color-primary-element-text);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+#app-dashboard .outlaw-client-download__button:focus-visible {
+    outline: 2px solid var(--color-main-text);
+    outline-offset: 3px;
+}
