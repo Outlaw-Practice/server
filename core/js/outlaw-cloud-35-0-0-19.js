@@ -12,10 +12,10 @@
             title.id = 'outlaw-client-title';
             title.textContent = 'Outlaw Cloud for Mac';
             const details = document.createElement('p');
-            details.textContent = 'Preview 35.0.0.18 · Apple silicon · macOS 14 or later';
+            details.textContent = 'Preview 35.0.0.19 · Apple silicon · macOS 14 or later';
             copy.append(title, details);
             const download = document.createElement('a');
-            download.href = '/source/outlaw-cloud-mac-35.0.0.18/Outlaw-Cloud-35.0.0.18-arm64.dmg';
+            download.href = '/source/outlaw-cloud-mac-35.0.0.19/Outlaw-Cloud-35.0.0.19-arm64.dmg';
             download.setAttribute('download', '');
             download.className = 'outlaw-client-download__button';
             download.textContent = 'Download for Mac';

@@ -20,7 +20,7 @@ class OC_Theme {
         \OCP\Util::addHeader('link', [
             'rel' => 'mask-icon', 'href' => $favicon, 'color' => '#789154',
         ]);
-        \OCP\Util::addScript('core', 'outlaw-cloud');
+        \OCP\Util::addScript('core', 'outlaw-cloud-35-0-0-19');
         \OCP\Util::addStyle('core', 'outlaw-cloud');
     }
 

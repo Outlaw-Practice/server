@@ -5,8 +5,8 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const { JSDOM } = require(process.argv[2] || 'jsdom');
-const script = fs.readFileSync(process.argv[3] || path.join(__dirname, '../core/js/outlaw-cloud.js'), 'utf8');
-const downloadPath = '/source/outlaw-cloud-mac-35.0.0.18/Outlaw-Cloud-35.0.0.18-arm64.dmg';
+const script = fs.readFileSync(process.argv[3] || path.join(__dirname, '../core/js/outlaw-cloud-35-0-0-19.js'), 'utf8');
+const downloadPath = '/source/outlaw-cloud-mac-35.0.0.19/Outlaw-Cloud-35.0.0.19-arm64.dmg';
 const tick = () => new Promise(resolve => setImmediate(resolve));
 async function close(dom) {
     dom.window.document.body.replaceChildren();
@@ -25,7 +25,7 @@ async function main() {
     assert.equal(document.querySelector('#app-dashboard > h2').nextElementSibling, card);
     assert.equal(card.querySelector('a').getAttribute('href'), downloadPath);
     assert.equal(card.querySelector('a').textContent, 'Download for Mac');
-    assert.match(card.textContent, /Preview 35\.0\.0\.18/);
+    assert.match(card.textContent, /Preview 35\.0\.0\.19/);
     assert.match(card.textContent, /Apple silicon/);
     assert.match(card.textContent, /macOS 14 or later/);
     assert.equal(document.getElementById(card.getAttribute('aria-labelledby')).textContent, 'Outlaw Cloud for Mac');
